@@ -1,0 +1,27 @@
+A classe veiculo representa a classe pai abstrata, ela serve para dar os parametros para as herdeiras 
+
+Marca, Modelo e Ano
+
+Ele serve como padrnização assimobrigando todos os herdeiros aterem ele 
+
+Pois sem esse metodos elas não vao funcionar assim não sendo obrigatorio o uso para padronização
+
+A classe veiculo é a classe pai ela que vai definir para as classes herdeiras(carro e moto) as funçoes e os atributos que todos podem ter
+
+todos que estão dentro dele
+
+Não pois as classe apenas podem herdar não criar outras
+
+Vem de uma classe termais de uma herdeira
+
+A POO nada mais é do que uma forma de organizar mais de um objeto assim podendo definir varios objetos tanto independentes quanto herdeiros para organizar e ultilizalos em varios programas e garantindo que estao padronizados 
+
+As classes seriam os "objetos" mas organizados e ate podendo coorelacionalos entre si servindo para organizar e facilitar a programação
+
+As heranças são e o lincamento de douas ou mais classe assim você deixa uma como pai e as outras como herdeiras, serivindo para padronização e organizar 
+
+A classe abstrata serve para padronizar as classes herdeiras assim forçando que todas elas tenham a classe abstrata para funcionar assim dexando mais organizado e padronizado
+
+Não consegui responder
+
+Não consegui responder
